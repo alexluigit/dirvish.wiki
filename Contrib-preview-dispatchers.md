@@ -15,3 +15,5 @@ Require: `ebook-meta' (executable)"
 
 (push 'azw3 dirvish-preview-dispatchers)
 ```
+
+Credit: @tianzhushan from emacs-china.org
